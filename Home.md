@@ -2,17 +2,17 @@
 
 ## Functions
 ### Basics
-* [AddHeader](AddHeader)
-* [SetParam](SetParam)
-* [Connect](Connect)
-* [SearchQuery](SearchQuery)
-* [GetObject](GetObject)
-* [Disconnect](Disconnect)
-* [Error](Error)
+* [AddHeader](wiki/AddHeader)
+* [SetParam](wiki/SetParam)
+* [Connect](wiki/Connect)
+* [SearchQuery](wiki/SearchQuery)
+* [GetObject](wiki/GetObject)
+* [Disconnect](wiki/Disconnect)
+* [Error](wiki/Error)
 
 ### Metadata
-* [GetMetadataTypes](GetMetadataTypes)
-* [GetMetadataResources](GetMetadataResources)
+* [GetMetadataTypes](wiki/GetMetadataTypes)
+* [GetMetadataResources](wiki/GetMetadataResources)
 * [GetMetadataClasses](GetMetadataClasses)
 * [GetMetadataTable](GetMetadataTable)
 * [GetMetadataObjects](GetMetadataObjects)
