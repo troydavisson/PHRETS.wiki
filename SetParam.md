@@ -12,7 +12,7 @@
 *    *force_basic_authentication* - Forces HTTP Basic authentication when True for buggy IIS servers. Default is False.
 *    *use_interealty_ua_auth* - Forces use of a different calculation for UA-Auth. Default is False.
 *    *disable_encoding_fix* - Disables automatic XML encoding fix if true
-*    *catch_last_response* - Enables [GetLastServerResponse()](#getlastserverresponse). Default is False.
+*    *catch_last_response* - Enables [GetLastServerResponse()](GetLastServerResponse). Default is False.
 *    *offset_support* - Turns on auto-'Offset' feature. Default is False
 *    *override_offset_protection* - Disables infinite loop protection of auto-'Offset' feature if true. Default is False.
 
