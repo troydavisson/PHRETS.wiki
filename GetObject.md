@@ -9,7 +9,7 @@
 `$location` - Optional. Used to return URLs rather than image data. Not always supported by the server. 1 is True (get URLs), 0 is False (get binary image data). Default is `0`
 
 ###### Return Value
-*Array*
+**Array**
 
 Each item in this array represents a single image that was returned. If multiple images requested, multiple array keys exist and the server may return these in any order.
 
