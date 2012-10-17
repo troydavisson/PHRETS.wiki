@@ -1,4 +1,4 @@
-### Connect
+### SearchQuery
 `SearchQuery ( string $resource, string $class, string $query [, array $options] )`
 
 ###### Parameters
