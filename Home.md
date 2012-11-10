@@ -1,3 +1,24 @@
+A simple, free, open source PHP library for using [RETS](http://www.rets.org).
+
+PHP + RETS = PHRETS
+
+## Introduction
+
+PHRETS provides PHP developers a way to integrate RETS functionality directly within new or existing code. A standard class of functions is made available to developers to connect and interact with a server much like they would with other APIs.
+
+PHRETS handles the following aspects of RETS communication for you:
+* Response parsing (for other non-XML responses such as HTTP multipart)
+* XML Parsing
+* Simple variables and arrays returned to the developer
+* RETS communication (over HTTP)
+* HTTP Header management
+* Authentication
+* Session/Cookie management
+
+## Download
+* Install using Composer.  Add [troydavisson/phrets](https://packagist.org/packages/troydavisson/phrets) to your `composer.json` file, `composer update` and you're set.
+* Manual download.  [Grab the source code here (from GitHub)](https://github.com/troydavisson/PHRETS/downloads).
+
 ## Examples  
 Note: These examples may not work in all cases depending on the features supported (and correctly implemented) by the RETS server
 
