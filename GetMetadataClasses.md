@@ -30,7 +30,7 @@ foreach ($resources as $resource) {
         echo "+ Resource {$resource['ResourceID']}\n";
         $classes = $rets->GetMetadataClasses($resource['ResourceID']);
         foreach ($classes as $class) {
-                echo "   + Class {$class['ClassName']} described as \"{$class['Description']}\"\n";
+                echo "   + Class {$class['ClassName']} described as " . $class['Description'] . "\n";
         }
 }
 ```
