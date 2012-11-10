@@ -1,4 +1,4 @@
-_Identified by "retsgw.flexmls.com" in the Login URL_
+_Identified by "retsgw.flexmls.com" in the [Login URL](GetLoginURL)_
 
 * Compression **is** supported. Add the following before you connect to enable GZIP compression. Lowers response time and bandwidth required for your tasks:  
 ```php
