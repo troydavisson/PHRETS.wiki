@@ -1,4 +1,6 @@
-## Examples
+## Examples  
+Note: These examples may not work in all cases depending on the features supported (and correctly implemented) by the RETS server
+
 #### Quick Connection Tests
 * [Connect, quick request to verify connection is good, disconnect](wiki/Connect, quick request to verify connection is good, disconnect)
 * [Connect (using User-Agent authentication), verify connection, disconnect](wiki/Connect (using User-Agent authentication), verify connection, disconnect)
