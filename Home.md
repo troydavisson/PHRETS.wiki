@@ -19,6 +19,9 @@ PHRETS handles the following aspects of RETS communication for you:
 * Install using Composer.  Add [troydavisson/phrets](https://packagist.org/packages/troydavisson/phrets) to your `composer.json` file, `composer update` and you're set.
 * Manual download.  [Grab the source code here (from GitHub)](https://github.com/troydavisson/PHRETS/downloads).
 
+## Get Help
+The best place to ask for help is in our [Google Group](http://groups.google.com/group/phrets)
+
 ## Examples  
 Note: These examples may not work in all cases depending on the features supported (and correctly implemented) by the RETS server
 
