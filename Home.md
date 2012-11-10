@@ -3,7 +3,7 @@ Note: These examples may not work in all cases depending on the features support
 
 #### Quick Connection Tests
 * [Connect, quick request to verify connection is good, disconnect](wiki/Connect, quick request to verify connection is good, disconnect)
-* [Connect (using User-Agent authentication), verify connection, disconnect](wiki/Connect (using User-Agent authentication), verify connection, disconnect)
+* [Connect (using User-Agent authentication), verify connection, disconnect](wiki/Connect using User-Agent authentication)
 * [Connect with a specific user-agent, verify and disconnect](wiki/Connect with a specific user-agent, verify and disconnect)  
 
 #### Data Downloads
