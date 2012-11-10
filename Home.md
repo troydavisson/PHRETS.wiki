@@ -8,12 +8,12 @@
 * [Connect, download listing data in CSV format, disconnect](wiki/Connect, download listing data in CSV format, disconnect) - Requires 'Offset' support on the server
 * [Connect, download listing data in CSV format, disconnect using auto-Offset feature](wiki/Connect, download listing data in CSV format, disconnect using auto-Offset feature) - Requires 'Offset' support on the server and PHRETS 1.0rc2 or greater
 
-# Documentation
+## Documentation
 [View the list of functions](wiki/Functions)
 
-# Code Snippets
+## Code Snippets
 * [Create MySQL tables from RETS metadata](wiki/Create MySQL tables from RETS metadata) - Takes the RETS METADATA-TABLE definitions and makes the SQL to create the database table in MySQL
 * [Create Batch List](wiki/Create Batch List) - Allows you to pass an array of values and returns a comma separated list of those values. Very helpful with PHRETS [GetObject()](wiki/GetObject) requests.
 
-# Tips and Tricks
+## Tips and Tricks
 * [flexmls RETS server](wiki/flexmls RETS server)
