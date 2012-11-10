@@ -16,7 +16,7 @@ Each array item represents a single object type available. Returns FALSE if requ
 <?php
 $object_types = $rets->GetMetadataObjects("Property");
 foreach ($object_types as $type) {
-        echo "+ Object {$type['ObjectType']} described as \"{$type['Description']}\"\n";
+        echo "+ Object {$type['ObjectType']} described as " . $type['Description'] . "\n";
 }
 ```
 ```
