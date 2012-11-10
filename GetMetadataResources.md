@@ -16,7 +16,7 @@ Each array item represents a single Resource. Returns `FALSE` if request for inf
 <?php
 $resources = $rets->GetMetadataResources();
 foreach ($resources as $resource) {
-        echo "+ Resource {$resource['ResourceID']} described as \"{$resource['Description']}\"\n";
+        echo "+ Resource {$resource['ResourceID']} described as " . $resource['Description'] . "\n";
 }
 ```
 ```
@@ -25,4 +25,4 @@ foreach ($resources as $resource) {
 ```
 
 ###### Related To
-[GetMetadataTypes](GetMetadataTypes), [GetMetadataClasses](GetMetadataClasses), [GetMetadataTable(GetMetadataTable)
+[GetMetadataTypes](GetMetadataTypes), [GetMetadataClasses](GetMetadataClasses), [GetMetadataTable](GetMetadataTable)
