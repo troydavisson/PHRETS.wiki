@@ -31,3 +31,6 @@ foreach ($types as $type) {
 + Resource Agent
   + Class AGT
 ```
+
+###### Related To
+[GetMetadataResources](GetMetadataResources), [GetMetadataClasses](GetMetadataClasses)
