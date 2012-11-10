@@ -1,9 +1,9 @@
-##### Purpose
+#### Purpose
 
 To take the field formats advertised by a RETS server and create a MySQL table according to those definitions.
 
 
-##### Example
+#### Example
 
 ```php
 <?php
@@ -24,7 +24,7 @@ $sql = create_table_sql_from_metadata($table_name, $rets_metadata, $rets_resourc
 mysql_query($sql);
 ```
 
-###### The Code
+#### The Code
 
 ```php
 <?php
@@ -93,5 +93,5 @@ function create_table_sql_from_metadata($table_name, $rets_metadata, $key_field,
 ```
 
 
-##### Other Notes
+#### Other Notes
 * The above code uses MySQL's COMMENT feature. This allows you to have a short description that goes along with each field which in this case gets filled in with the most user-friendly (usually) description of the field available from the RETS server. This is very handy when viewed through applications such as phpMyAdmin which will include the field name and the value of COMMENT when viewing a table to make referencing field values easier. To access those COMMENT values directly in SQL, use "SHOW FULL FIELDS FROM $table_name"
