@@ -12,7 +12,7 @@ Returns the field names from the referenced [SearchQuery()](SearchQuery) respons
 Returns the list of field names from the referenced SearchQuery().
 
 ###### Usage Examples
-**Unrealistic example but powerful if used creatively**
+Unrealistic example but powerful if used creatively  
 ```php
 <?php
 // make search request
