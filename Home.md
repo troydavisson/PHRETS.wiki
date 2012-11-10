@@ -1,4 +1,4 @@
-# Examples
+## Examples
 #### Quick Connection Tests
 * [Connect, quick request to verify connection is good, disconnect](wiki/Connect, quick request to verify connection is good, disconnect)
 * [Connect (using User-Agent authentication), verify connection, disconnect](wiki/Connect (using User-Agent authentication), verify connection, disconnect)
