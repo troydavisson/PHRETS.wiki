@@ -1,4 +1,3 @@
-## Functions
 ### Basics
 * [AddHeader](AddHeader)
 * [SetParam](SetParam)
