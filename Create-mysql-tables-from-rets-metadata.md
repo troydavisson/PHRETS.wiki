@@ -6,6 +6,7 @@ To take the field formats advertised by a RETS server and create a MySQL table a
 ##### Example
 
 ```php
+<?php
 // gets resource information.  need this for the KeyField
 $rets_resource_info = $rets->GetMetadataInfo();
 
@@ -26,6 +27,7 @@ mysql_query($sql);
 ###### The Code
 
 ```php
+<?php
 function create_table_sql_from_metadata($table_name, $rets_metadata, $key_field, $field_prefix = "") {
 
         $sql_query = "CREATE TABLE {$table_name} (\n";
