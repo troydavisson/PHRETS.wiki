@@ -15,7 +15,7 @@ $property_classes = array("A","B","C");
 
 // DateTime which is used to determine how far back to retrieve records.
 // using a really old date so we can get everything
-$previous_start_time = "1980-01-01T00:00:00";
+$previous_start_time = "1980-01-01T00:00:00+";
 
 //////////////////////////////
 
