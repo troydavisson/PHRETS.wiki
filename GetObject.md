@@ -96,5 +96,23 @@ foreach ($photos as $photo) {
         }
 }
 ```
+Pulls all photos for 12345, encodes image data, and outputs <img> to browser
+```php
+<?php
+$photos = $rets->GetObject("Property", "Photo", "12345", "*", 0);
+foreach ($photos as $photo) {
+        $listing = $photo['Content-ID'];
+        $number = $photo['Object-ID'];
+
+    if ($photo['Success'] == true) {
+        $contentType = $photo['Content-Type'];
+        $base64 = base64_encode($photo['Data']); 
+		echo "<img src='data:{$contentType};base64,{$base64}' />";
+    }
+    else {
+        echo "({$listing}-{$number}): {$photo['ReplyCode']} = {$photo['ReplyText']}\n";
+    }
+}
+```
 ###### Related To
 [AddHeader](AddHeader), [SetParam](SetParam), [Disconnect](Disconnect)
