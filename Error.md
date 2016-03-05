@@ -1,3 +1,6 @@
+> *_Note_*: This page documents capabilities available in the older 1.x version.  Please see this repository's README file for the new 2.x version documentation.
+
+
 ### Error
 `Error ( )`
 
