@@ -1,3 +1,6 @@
+> *_Note_*: This page documents capabilities available in the older 1.x version.  Please see this repository's README file for the new 2.x version documentation.
+
+
 #### Purpose
 
 To take the field formats advertised by a RETS server and create a MySQL table according to those definitions.
