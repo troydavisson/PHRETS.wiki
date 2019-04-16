@@ -1,40 +1,36 @@
 > *_Note_*: This page documents capabilities available in the older 1.x version.  Please see this repository's README file for the new 2.x version documentation.
 
 
-#### Purpose
+*Purpose*
 
 To take the field formats advertised by a RETS server and create a MySQL table according to those definitions.
 
+*Example*
 
-#### Example
+<pre><code>$connect = $rets->Login();
 
-```php
-<?php
-// gets resource information.  need this for the KeyField
-$rets_resource_info = $rets->GetMetadataInfo();
+// getting system meta data
+$system = $rets->GetSystemMetadata();
 
+// list of available resources
+$resources = $system->getResources();
+
+// array of available property types
+$classes = $rets->GetClassesMetadata('Property');
+
+// manually setting resouce and class (class = Property Type)
 $resource = "Property";
-$class = "RES";
-// or set through a loop
-
-// pull field format information for this class
-$rets_metadata = $rets->GetSystemMetadata($resource, $class);
+$class = "RE_1";
 
 $table_name = "rets_".strtolower($resource)."_".strtolower($class);
-// i.e. rets_property_res
+$fields = $rets->GetTableMetadata($resource,$class);
 
-$sql = create_table_sql_from_metadata($table_name, $rets_metadata, "L_ListingID");
+$sql = create_table_sql_from_metadata($table_name, $fields, "L_ListingID");
+echo $sql;</code></pre>
 
+*The Code*
 
-mysql_query($sql);
-```
-
-#### The Code
-
-```php
-<?php
-
-function create_table_sql_from_metadata($table_name, $rets_metadata, $key_field, $field_prefix = "") {
+<pre><code>function create_table_sql_from_metadata($table_name, $rets_metadata, $key_field, $field_prefix = "") {
 	$sql_query = "CREATE TABLE ".$table_name." (\n";
 	foreach ($rets_metadata as $field) {
 		$cleaned_comment = addslashes($field->getLongName());
@@ -71,9 +67,7 @@ function create_table_sql_from_metadata($table_name, $rets_metadata, $key_field,
 	}
 	$sql_query .=  "PRIMARY KEY(`".$field_prefix.$key_field."`) )";
 	return $sql_query;
-}
-
-```
+}</code></pre>
 
 
 #### Other Notes
